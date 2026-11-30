@@ -1,0 +1,40 @@
+{
+    "textures": {
+        "data": "shader:block/carrier",
+        "particle": "shader:block/carrier"
+    },
+    "elements": [
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 0],
+            "shade_direction_override": "up",
+            "faces": {
+                "south": { "texture": "#data", "uv": [0.25, 4, 0.75, 12] }
+            }
+        },
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 0],
+            "shade_direction_override": "up",
+            "faces": {
+                "south": { "texture": "#data", "uv": [1.25, 4, 1.75, 12] }
+            }
+        },
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 0],
+            "shade_direction_override": "up",
+            "faces": {
+                "south": { "texture": "#data", "uv": [2.25, 4, 2.75, 12] }
+            }
+        },
+        {
+            "from": [0, 0, 0],
+            "to": [16, 16, 0],
+            "shade_direction_override": "up",
+            "faces": {
+                "south": { "texture": "#data", "uv": [3.25, 4, 3.75, 12] }
+            }
+        }
+    ]
+}

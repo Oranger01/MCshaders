@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "Lidar · 世界空间扫描",
+        "min_format": [97,1],
+        "max_format": [98,0]
+    }
+}
