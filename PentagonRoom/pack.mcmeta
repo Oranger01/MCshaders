@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "正五边形径向映射",
+        "min_format": [97,1],
+        "max_format": [98,0]
+    }
+}
