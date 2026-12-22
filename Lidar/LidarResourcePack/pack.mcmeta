@@ -1,0 +1,7 @@
+{
+    "pack": {
+        "description": "世界空间扫描（资源包）",
+        "min_format": [97,1],
+        "max_format": [98,0]
+    }
+}
