@@ -23,9 +23,9 @@
 
 ## 使用
 - 开启
-/function shader:enable    # 给当前玩家挂 carrier + 开 lr:void_anchor
+/function shader:enable
 - 关闭
-/function shader:disable   # 移除 carrier + 关效果
+/function shader:disable
 
 - `enable` 会给玩家打 `shadervoid` 标签、在眼前 1 格生成一个 `item_display` carrier，并执行 `posteffect add @s lr:void_anchor`。
 - `tick` 只维护带 `shadervoid` 标签的玩家：carrier 丢失会补，玩家移动/转头时跟随到眼前 1 格。
