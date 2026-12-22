@@ -16,17 +16,29 @@ shader 里的房间坐标是**硬编码**的，需要按下面的位置建房：
 - 地板 `y = 199`；墙在 `x/z = -16` 与 `15`，高 5 格；天花板 `y = 205`
 
 建房指令  位置(0, 200, 0)
+
 fill -17 198 -17 17 206 17 minecraft:air
+
 fill -16 199 -16 15 199 15 minecraft:snow_block
+
 fill -16 205 -16 15 205 15 minecraft:light
+
 fill -16 200 -16 -12 204 -16 minecraft:red_concrete
+
 fill -11 200 -16 10 204 -16 minecraft:yellow_concrete
+
 fill 11 200 -16 15 204 -16 minecraft:lime_concrete
+
 fill 15 200 -15 15 204 4 minecraft:lime_concrete
+
 fill 15 200 5 15 204 15 minecraft:light_blue_concrete
+
 fill 0 200 15 14 204 15 minecraft:light_blue_concrete
+
 fill -16 200 15 -1 204 15 minecraft:purple_concrete
+
 fill -16 200 5 -16 204 14 minecraft:purple_concrete
+
 fill -16 200 -15 -16 204 4 minecraft:red_concrete
 
 ## 效果说明
