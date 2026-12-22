@@ -4,7 +4,7 @@
 
 ## 环境要求
 
-- **Minecraft 26.3**
+- **Minecraft Java 26.3**
 - 把 `PentagonRoom` 文件夹（或打包成的 zip）放进 `.minecraft/resourcepacks/`，在资源包界面**只启用它**即可。
 - **必须禁用 Sodium**（以及 Iris 的地形覆盖）：Sodium 不支持资源包替换地形 shader。
 
